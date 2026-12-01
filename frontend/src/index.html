@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerenciador de Categorias</title>
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Gerenciador de Categorias</h1>
+
+    <section class="formulario">
+      <h2>Nova categoria</h2>
+
+      <form id="task-form">
+        <label for="descricao">Nome</label>
+        <input type="text" id="descricao" name="nome" placeholder="Digite o nome da categoria" required>
+
+        <label for="imagem">Imagem</label>
+        <input type="text" id="imagem" name="imagem" placeholder="Digite o caminho da imagem">
+
+        <button type="submit" class="btn-cadastrar"> Cadastrar categoria </button>
+      </form>
+    </section>
+
+    <section class="tarefas">
+      <h2>Categorias cadastradas</h2>
+
+      <div id="task-list"></div>
+
+      <button type="button" id="refresh-button" class="btn-atualizar-lista"> Atualizar lista </button>
+    </section>
+
+    <p id="message" role="status" aria-live="polite"></p>
+  </main>
+
+  <div id="edit-modal" role="dialog" aria-modal="true" aria-labelledby="edit-modal-title" style="display: none;">
+    <div class="modal-conteudo">
+
+      <h2 id="edit-modal-title">Editar categoria</h2>
+
+      <form id="edit-task-form">
+
+        <input type="hidden" id="edit-id">
+
+        <label for="edit-descricao">Nome</label>
+        <input type="text" id="edit-descricao" required>
+
+        <label for="edit-imagem">Imagem</label>
+        <input type="text" id="edit-imagem">
+
+        <div class="modal-acoes">
+          <button type="submit" class="btn-salvar"> Salvar alterações </button>
+          <button type="button" id="cancel-edit" class="btn-cancelar"> Cancelar </button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <script src="../scripts/script.js"></script>
+</body>
+</html>
