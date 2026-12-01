@@ -144,18 +144,18 @@ button:hover {
    LISTAGEM DE TAREFAS
 ======================================== */
 
-.task {
+.category {
   margin-top: 12px;
   padding: 15px;
   border: 1px solid #ddd;
   border-radius: 6px;
 }
 
-.task h3 {
+.category h3 {
   margin-top: 0;
 }
 
-.task button {
+.category button {
   margin-right: 8px;
 }
 
@@ -201,18 +201,18 @@ button:hover {
 }
 
 /* Formulário */
-#edit-task-form {
+#edit-category-form {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-#edit-task-form label {
+#edit-category-form label {
   font-weight: bold;
   color: #444;
 }
 
-#edit-task-form input {
+#edit-category-form input {
   width: 100%;
   padding: 10px;
   border: 1px solid #ccc;
@@ -220,7 +220,7 @@ button:hover {
   font-size: 15px;
 }
 
-#edit-task-form input:focus {
+#edit-category-form input:focus {
   outline: none;
   border-color: #2563eb;
   box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
